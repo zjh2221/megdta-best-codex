@@ -1,0 +1,362 @@
+2026-04-29 17:44:28 | INFO | GPU will be used for training (NVIDIA GeForce RTX 4090)
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_use_edges_features in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_edge_features_fill in hyper parameters, mean will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_use_activation in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_activation in hyper parameters, ReLU will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_use_bn in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_n_layers in hyper parameters, 1 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_heads_0 in hyper parameters, 1 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gatv1_dropout_0 in hyper parameters, 0.0 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gcn_use_activation in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gcn_activation in hyper parameters, ReLU will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gcn_use_bn in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gcn_n_layers in hyper parameters, 1 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gcn_n_out_0 in hyper parameters, 64 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gat_gcn_graph_pool_type in hyper parameters, mean will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_use_gine in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gine_use_activation in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gine_activation in hyper parameters, ReLU will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gine_use_bn in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gine_n_layers in hyper parameters, 1 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gine_n_out_0 in hyper parameters, 64 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gine_graph_pool_type in hyper parameters, mean will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_use_qgnn in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_qgnn_use_activation in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_qgnn_activation in hyper parameters, ReLU will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_qgnn_use_bn in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_qgnn_n_layers in hyper parameters, 1 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_qgnn_n_out_0 in hyper parameters, 16 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_qgnn_graph_pool_type in hyper parameters, mean will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_use_gmf in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gmf_use_activation in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gmf_activation in hyper parameters, ReLU will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gmf_use_bn in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gmf_n_layers in hyper parameters, 1 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gmf_n_out_0 in hyper parameters, 64 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_gmf_graph_pool_type in hyper parameters, mean will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_post_n_fc_layers in hyper parameters, 1 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_post_fc_use_bn in hyper parameters, True will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_post_fc_n_out_0 in hyper parameters, 1024 will be used instead
+2026-04-29 17:44:28 | DEBUG | No key prot_staked_post_fc_dropout_0 in hyper parameters, 0.1 will be used instead
+2026-04-29 17:45:16 | INFO | Testing fold 0 on davis dataset
+2026-04-29 17:49:54 | INFO | Fold       | 0
+2026-04-29 17:49:54 | INFO | Epoch      | 10
+2026-04-29 17:49:54 | INFO | Train      | {'mse': 0.277} | loss: 0.277
+2026-04-29 17:49:54 | INFO | Test | {'mse': 0.365, 'rm2': 0.57, 'ci': 0.873} | loss: 0.365
+2026-04-29 17:54:34 | INFO | Fold       | 0
+2026-04-29 17:54:34 | INFO | Epoch      | 20
+2026-04-29 17:54:34 | INFO | Train      | {'mse': 0.156} | loss: 0.156
+2026-04-29 17:54:34 | INFO | Test | {'mse': 0.287, 'rm2': 0.595, 'ci': 0.879} | loss: 0.287
+2026-04-29 17:59:10 | INFO | Fold       | 0
+2026-04-29 17:59:10 | INFO | Epoch      | 30
+2026-04-29 17:59:10 | INFO | Train      | {'mse': 0.095} | loss: 0.095
+2026-04-29 17:59:10 | INFO | Test | {'mse': 0.247, 'rm2': 0.679, 'ci': 0.884} | loss: 0.247
+2026-04-29 18:03:56 | INFO | Fold       | 0
+2026-04-29 18:03:56 | INFO | Epoch      | 40
+2026-04-29 18:03:56 | INFO | Train      | {'mse': 0.066} | loss: 0.066
+2026-04-29 18:03:56 | INFO | Test | {'mse': 0.248, 'rm2': 0.641, 'ci': 0.898} | loss: 0.248
+2026-04-29 18:09:00 | INFO | Fold       | 0
+2026-04-29 18:09:00 | INFO | Epoch      | 50
+2026-04-29 18:09:00 | INFO | Train      | {'mse': 0.051} | loss: 0.051
+2026-04-29 18:09:00 | INFO | Test | {'mse': 0.227, 'rm2': 0.691, 'ci': 0.895} | loss: 0.227
+2026-04-29 18:13:49 | INFO | Fold       | 0
+2026-04-29 18:13:49 | INFO | Epoch      | 60
+2026-04-29 18:13:49 | INFO | Train      | {'mse': 0.041} | loss: 0.041
+2026-04-29 18:13:49 | INFO | Test | {'mse': 0.223, 'rm2': 0.703, 'ci': 0.898} | loss: 0.223
+2026-04-29 18:19:14 | INFO | Fold       | 0
+2026-04-29 18:19:14 | INFO | Epoch      | 70
+2026-04-29 18:19:14 | INFO | Train      | {'mse': 0.035} | loss: 0.035
+2026-04-29 18:19:14 | INFO | Test | {'mse': 0.219, 'rm2': 0.726, 'ci': 0.894} | loss: 0.219
+2026-04-29 18:24:08 | INFO | Fold       | 0
+2026-04-29 18:24:08 | INFO | Epoch      | 80
+2026-04-29 18:24:08 | INFO | Train      | {'mse': 0.032} | loss: 0.032
+2026-04-29 18:24:08 | INFO | Test | {'mse': 0.227, 'rm2': 0.708, 'ci': 0.899} | loss: 0.227
+2026-04-29 18:29:56 | INFO | Fold       | 0
+2026-04-29 18:29:56 | INFO | Epoch      | 90
+2026-04-29 18:29:56 | INFO | Train      | {'mse': 0.025} | loss: 0.025
+2026-04-29 18:29:56 | INFO | Test | {'mse': 0.222, 'rm2': 0.711, 'ci': 0.898} | loss: 0.222
+2026-04-29 18:35:02 | INFO | Fold       | 0
+2026-04-29 18:35:02 | INFO | Epoch      | 100
+2026-04-29 18:35:02 | INFO | Train      | {'mse': 0.019} | loss: 0.019
+2026-04-29 18:35:02 | INFO | Test | {'mse': 0.205, 'rm2': 0.728, 'ci': 0.902} | loss: 0.205
+2026-04-29 18:39:50 | INFO | Fold       | 0
+2026-04-29 18:39:50 | INFO | Epoch      | 110
+2026-04-29 18:39:50 | INFO | Train      | {'mse': 0.017} | loss: 0.017
+2026-04-29 18:39:50 | INFO | Test | {'mse': 0.209, 'rm2': 0.731, 'ci': 0.902} | loss: 0.209
+2026-04-29 18:44:21 | INFO | Fold       | 0
+2026-04-29 18:44:21 | INFO | Epoch      | 120
+2026-04-29 18:44:21 | INFO | Train      | {'mse': 0.016} | loss: 0.016
+2026-04-29 18:44:21 | INFO | Test | {'mse': 0.203, 'rm2': 0.745, 'ci': 0.9} | loss: 0.203
+2026-04-29 18:48:59 | INFO | Fold       | 0
+2026-04-29 18:48:59 | INFO | Epoch      | 130
+2026-04-29 18:48:59 | INFO | Train      | {'mse': 0.014} | loss: 0.014
+2026-04-29 18:48:59 | INFO | Test | {'mse': 0.199, 'rm2': 0.745, 'ci': 0.903} | loss: 0.199
+2026-04-29 18:53:22 | INFO | Fold       | 0
+2026-04-29 18:53:22 | INFO | Epoch      | 140
+2026-04-29 18:53:22 | INFO | Train      | {'mse': 0.012} | loss: 0.012
+2026-04-29 18:53:22 | INFO | Test | {'mse': 0.199, 'rm2': 0.746, 'ci': 0.908} | loss: 0.199
+2026-04-29 18:57:55 | INFO | Fold       | 0
+2026-04-29 18:57:55 | INFO | Epoch      | 150
+2026-04-29 18:57:55 | INFO | Train      | {'mse': 0.016} | loss: 0.016
+2026-04-29 18:57:55 | INFO | Test | {'mse': 0.202, 'rm2': 0.729, 'ci': 0.91} | loss: 0.202
+2026-04-29 19:02:23 | INFO | Fold       | 0
+2026-04-29 19:02:23 | INFO | Epoch      | 160
+2026-04-29 19:02:23 | INFO | Train      | {'mse': 0.012} | loss: 0.012
+2026-04-29 19:02:23 | INFO | Test | {'mse': 0.209, 'rm2': 0.726, 'ci': 0.901} | loss: 0.21
+2026-04-29 19:07:04 | INFO | Fold       | 0
+2026-04-29 19:07:04 | INFO | Epoch      | 170
+2026-04-29 19:07:04 | INFO | Train      | {'mse': 0.014} | loss: 0.014
+2026-04-29 19:07:04 | INFO | Test | {'mse': 0.205, 'rm2': 0.736, 'ci': 0.904} | loss: 0.205
+2026-04-29 19:11:33 | INFO | Fold       | 0
+2026-04-29 19:11:33 | INFO | Epoch      | 180
+2026-04-29 19:11:33 | INFO | Train      | {'mse': 0.008} | loss: 0.008
+2026-04-29 19:11:33 | INFO | Test | {'mse': 0.196, 'rm2': 0.748, 'ci': 0.908} | loss: 0.196
+2026-04-29 19:16:22 | INFO | Fold       | 0
+2026-04-29 19:16:22 | INFO | Epoch      | 190
+2026-04-29 19:16:22 | INFO | Train      | {'mse': 0.011} | loss: 0.011
+2026-04-29 19:16:22 | INFO | Test | {'mse': 0.196, 'rm2': 0.735, 'ci': 0.902} | loss: 0.196
+2026-04-29 19:20:53 | INFO | Fold       | 0
+2026-04-29 19:20:53 | INFO | Epoch      | 200
+2026-04-29 19:20:53 | INFO | Train      | {'mse': 0.01} | loss: 0.01
+2026-04-29 19:20:53 | INFO | Test | {'mse': 0.203, 'rm2': 0.736, 'ci': 0.907} | loss: 0.203
+2026-04-29 19:25:40 | INFO | Fold       | 0
+2026-04-29 19:25:40 | INFO | Epoch      | 210
+2026-04-29 19:25:40 | INFO | Train      | {'mse': 0.008} | loss: 0.008
+2026-04-29 19:25:40 | INFO | Test | {'mse': 0.195, 'rm2': 0.745, 'ci': 0.909} | loss: 0.195
+2026-04-29 19:30:24 | INFO | Fold       | 0
+2026-04-29 19:30:24 | INFO | Epoch      | 220
+2026-04-29 19:30:24 | INFO | Train      | {'mse': 0.008} | loss: 0.008
+2026-04-29 19:30:24 | INFO | Test | {'mse': 0.194, 'rm2': 0.731, 'ci': 0.91} | loss: 0.194
+2026-04-29 19:34:59 | INFO | Fold       | 0
+2026-04-29 19:34:59 | INFO | Epoch      | 230
+2026-04-29 19:34:59 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 19:34:59 | INFO | Test | {'mse': 0.197, 'rm2': 0.745, 'ci': 0.911} | loss: 0.197
+2026-04-29 19:39:31 | INFO | Fold       | 0
+2026-04-29 19:39:31 | INFO | Epoch      | 240
+2026-04-29 19:39:31 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 19:39:31 | INFO | Test | {'mse': 0.192, 'rm2': 0.744, 'ci': 0.911} | loss: 0.192
+2026-04-29 19:44:24 | INFO | Fold       | 0
+2026-04-29 19:44:24 | INFO | Epoch      | 250
+2026-04-29 19:44:24 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+2026-04-29 19:44:24 | INFO | Test | {'mse': 0.191, 'rm2': 0.752, 'ci': 0.912} | loss: 0.191
+2026-04-29 19:49:10 | INFO | Fold       | 0
+2026-04-29 19:49:10 | INFO | Epoch      | 260
+2026-04-29 19:49:10 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 19:49:10 | INFO | Test | {'mse': 0.193, 'rm2': 0.753, 'ci': 0.911} | loss: 0.193
+2026-04-29 19:53:42 | INFO | Fold       | 0
+2026-04-29 19:53:42 | INFO | Epoch      | 270
+2026-04-29 19:53:42 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+2026-04-29 19:53:42 | INFO | Test | {'mse': 0.189, 'rm2': 0.756, 'ci': 0.911} | loss: 0.189
+2026-04-29 19:58:38 | INFO | Fold       | 0
+2026-04-29 19:58:38 | INFO | Epoch      | 280
+2026-04-29 19:58:38 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 19:58:38 | INFO | Test | {'mse': 0.199, 'rm2': 0.749, 'ci': 0.909} | loss: 0.199
+2026-04-29 20:03:09 | INFO | Fold       | 0
+2026-04-29 20:03:09 | INFO | Epoch      | 290
+2026-04-29 20:03:09 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+2026-04-29 20:03:09 | INFO | Test | {'mse': 0.193, 'rm2': 0.741, 'ci': 0.909} | loss: 0.193
+2026-04-29 20:07:51 | INFO | Fold       | 0
+2026-04-29 20:07:51 | INFO | Epoch      | 300
+2026-04-29 20:07:51 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 20:07:51 | INFO | Test | {'mse': 0.191, 'rm2': 0.76, 'ci': 0.913} | loss: 0.191
+2026-04-29 20:12:17 | INFO | Fold       | 0
+2026-04-29 20:12:17 | INFO | Epoch      | 310
+2026-04-29 20:12:17 | INFO | Train      | {'mse': 0.008} | loss: 0.008
+2026-04-29 20:12:17 | INFO | Test | {'mse': 0.201, 'rm2': 0.752, 'ci': 0.907} | loss: 0.201
+2026-04-29 20:17:06 | INFO | Fold       | 0
+2026-04-29 20:17:06 | INFO | Epoch      | 320
+2026-04-29 20:17:06 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 20:17:06 | INFO | Test | {'mse': 0.195, 'rm2': 0.757, 'ci': 0.911} | loss: 0.195
+2026-04-29 20:21:35 | INFO | Fold       | 0
+2026-04-29 20:21:35 | INFO | Epoch      | 330
+2026-04-29 20:21:35 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 20:21:35 | INFO | Test | {'mse': 0.202, 'rm2': 0.745, 'ci': 0.905} | loss: 0.202
+2026-04-29 20:26:04 | INFO | Fold       | 0
+2026-04-29 20:26:04 | INFO | Epoch      | 340
+2026-04-29 20:26:04 | INFO | Train      | {'mse': 0.004} | loss: 0.004
+2026-04-29 20:26:04 | INFO | Test | {'mse': 0.193, 'rm2': 0.754, 'ci': 0.913} | loss: 0.193
+2026-04-29 20:30:48 | INFO | Fold       | 0
+2026-04-29 20:30:48 | INFO | Epoch      | 350
+2026-04-29 20:30:48 | INFO | Train      | {'mse': 0.004} | loss: 0.004
+2026-04-29 20:30:48 | INFO | Test | {'mse': 0.19, 'rm2': 0.745, 'ci': 0.91} | loss: 0.19
+2026-04-29 20:35:20 | INFO | Fold       | 0
+2026-04-29 20:35:20 | INFO | Epoch      | 360
+2026-04-29 20:35:20 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+2026-04-29 20:35:20 | INFO | Test | {'mse': 0.201, 'rm2': 0.735, 'ci': 0.904} | loss: 0.201
+2026-04-29 20:39:57 | INFO | Fold       | 0
+2026-04-29 20:39:57 | INFO | Epoch      | 370
+2026-04-29 20:39:57 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+2026-04-29 20:39:57 | INFO | Test | {'mse': 0.195, 'rm2': 0.753, 'ci': 0.908} | loss: 0.195
+2026-04-29 20:44:31 | INFO | Fold       | 0
+2026-04-29 20:44:31 | INFO | Epoch      | 380
+2026-04-29 20:44:31 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+2026-04-29 20:44:31 | INFO | Test | {'mse': 0.189, 'rm2': 0.761, 'ci': 0.912} | loss: 0.189
+2026-04-29 20:48:58 | INFO | Fold       | 0
+2026-04-29 20:48:58 | INFO | Epoch      | 390
+2026-04-29 20:48:58 | INFO | Train      | {'mse': 0.004} | loss: 0.004
+2026-04-29 20:48:58 | INFO | Test | {'mse': 0.19, 'rm2': 0.75, 'ci': 0.91} | loss: 0.19
+2026-04-29 20:53:49 | INFO | Fold       | 0
+2026-04-29 20:53:49 | INFO | Epoch      | 400
+2026-04-29 20:53:49 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+2026-04-29 20:53:49 | INFO | Test | {'mse': 0.194, 'rm2': 0.753, 'ci': 0.909} | loss: 0.194
+2026-04-29 20:53:49 | INFO | Testing fold 1 on davis dataset
+2026-04-29 20:58:23 | INFO | Fold       | 1
+2026-04-29 20:58:23 | INFO | Epoch      | 10
+2026-04-29 20:58:23 | INFO | Train      | {'mse': 0.278} | loss: 0.277
+2026-04-29 20:58:23 | INFO | Test | {'mse': 0.39, 'rm2': 0.45, 'ci': 0.87} | loss: 0.39
+2026-04-29 21:03:08 | INFO | Fold       | 1
+2026-04-29 21:03:08 | INFO | Epoch      | 20
+2026-04-29 21:03:08 | INFO | Train      | {'mse': 0.161} | loss: 0.161
+2026-04-29 21:03:08 | INFO | Test | {'mse': 0.311, 'rm2': 0.585, 'ci': 0.87} | loss: 0.311
+2026-04-29 21:07:58 | INFO | Fold       | 1
+2026-04-29 21:07:58 | INFO | Epoch      | 30
+2026-04-29 21:07:58 | INFO | Train      | {'mse': 0.095} | loss: 0.095
+2026-04-29 21:07:58 | INFO | Test | {'mse': 0.264, 'rm2': 0.665, 'ci': 0.877} | loss: 0.264
+2026-04-29 21:12:37 | INFO | Fold       | 1
+2026-04-29 21:12:37 | INFO | Epoch      | 40
+2026-04-29 21:12:37 | INFO | Train      | {'mse': 0.069} | loss: 0.069
+2026-04-29 21:12:37 | INFO | Test | {'mse': 0.232, 'rm2': 0.688, 'ci': 0.889} | loss: 0.232
+2026-04-29 21:17:33 | INFO | Fold       | 1
+2026-04-29 21:17:33 | INFO | Epoch      | 50
+2026-04-29 21:17:33 | INFO | Train      | {'mse': 0.05} | loss: 0.05
+2026-04-29 21:17:33 | INFO | Test | {'mse': 0.245, 'rm2': 0.634, 'ci': 0.878} | loss: 0.245
+2026-04-29 21:22:34 | INFO | Fold       | 1
+2026-04-29 21:22:34 | INFO | Epoch      | 60
+2026-04-29 21:22:34 | INFO | Train      | {'mse': 0.042} | loss: 0.042
+2026-04-29 21:22:34 | INFO | Test | {'mse': 0.214, 'rm2': 0.727, 'ci': 0.901} | loss: 0.214
+2026-04-29 21:27:23 | INFO | Fold       | 1
+2026-04-29 21:27:23 | INFO | Epoch      | 70
+2026-04-29 21:27:23 | INFO | Train      | {'mse': 0.037} | loss: 0.037
+2026-04-29 21:27:23 | INFO | Test | {'mse': 0.212, 'rm2': 0.707, 'ci': 0.909} | loss: 0.212
+2026-04-29 21:31:58 | INFO | Fold       | 1
+2026-04-29 21:31:58 | INFO | Epoch      | 80
+2026-04-29 21:31:58 | INFO | Train      | {'mse': 0.029} | loss: 0.029
+2026-04-29 21:31:58 | INFO | Test | {'mse': 0.203, 'rm2': 0.736, 'ci': 0.902} | loss: 0.203
+2026-04-29 21:37:12 | INFO | Fold       | 1
+2026-04-29 21:37:12 | INFO | Epoch      | 90
+2026-04-29 21:37:12 | INFO | Train      | {'mse': 0.028} | loss: 0.028
+2026-04-29 21:37:12 | INFO | Test | {'mse': 0.208, 'rm2': 0.724, 'ci': 0.904} | loss: 0.208
+2026-04-29 21:41:44 | INFO | Fold       | 1
+2026-04-29 21:41:44 | INFO | Epoch      | 100
+2026-04-29 21:41:44 | INFO | Train      | {'mse': 0.02} | loss: 0.02
+2026-04-29 21:41:44 | INFO | Test | {'mse': 0.203, 'rm2': 0.74, 'ci': 0.906} | loss: 0.203
+2026-04-29 21:46:40 | INFO | Fold       | 1
+2026-04-29 21:46:40 | INFO | Epoch      | 110
+2026-04-29 21:46:40 | INFO | Train      | {'mse': 0.021} | loss: 0.021
+2026-04-29 21:46:40 | INFO | Test | {'mse': 0.203, 'rm2': 0.735, 'ci': 0.904} | loss: 0.203
+2026-04-29 21:51:28 | INFO | Fold       | 1
+2026-04-29 21:51:28 | INFO | Epoch      | 120
+2026-04-29 21:51:28 | INFO | Train      | {'mse': 0.028} | loss: 0.028
+2026-04-29 21:51:28 | INFO | Test | {'mse': 0.215, 'rm2': 0.726, 'ci': 0.901} | loss: 0.215
+2026-04-29 21:56:27 | INFO | Fold       | 1
+2026-04-29 21:56:27 | INFO | Epoch      | 130
+2026-04-29 21:56:27 | INFO | Train      | {'mse': 0.016} | loss: 0.016
+2026-04-29 21:56:27 | INFO | Test | {'mse': 0.196, 'rm2': 0.75, 'ci': 0.908} | loss: 0.196
+2026-04-29 22:01:01 | INFO | Fold       | 1
+2026-04-29 22:01:01 | INFO | Epoch      | 140
+2026-04-29 22:01:01 | INFO | Train      | {'mse': 0.014} | loss: 0.014
+2026-04-29 22:01:01 | INFO | Test | {'mse': 0.203, 'rm2': 0.737, 'ci': 0.907} | loss: 0.203
+2026-04-29 22:05:54 | INFO | Fold       | 1
+2026-04-29 22:05:54 | INFO | Epoch      | 150
+2026-04-29 22:05:54 | INFO | Train      | {'mse': 0.013} | loss: 0.013
+2026-04-29 22:05:54 | INFO | Test | {'mse': 0.197, 'rm2': 0.741, 'ci': 0.913} | loss: 0.197
+2026-04-29 22:10:30 | INFO | Fold       | 1
+2026-04-29 22:10:30 | INFO | Epoch      | 160
+2026-04-29 22:10:30 | INFO | Train      | {'mse': 0.012} | loss: 0.012
+2026-04-29 22:10:30 | INFO | Test | {'mse': 0.187, 'rm2': 0.759, 'ci': 0.911} | loss: 0.187
+2026-04-29 22:15:09 | INFO | Fold       | 1
+2026-04-29 22:15:09 | INFO | Epoch      | 170
+2026-04-29 22:15:09 | INFO | Train      | {'mse': 0.013} | loss: 0.013
+2026-04-29 22:15:09 | INFO | Test | {'mse': 0.194, 'rm2': 0.748, 'ci': 0.909} | loss: 0.194
+2026-04-29 22:20:17 | INFO | Fold       | 1
+2026-04-29 22:20:17 | INFO | Epoch      | 180
+2026-04-29 22:20:17 | INFO | Train      | {'mse': 0.012} | loss: 0.012
+2026-04-29 22:20:17 | INFO | Test | {'mse': 0.191, 'rm2': 0.751, 'ci': 0.915} | loss: 0.191
+2026-04-29 22:25:17 | INFO | Fold       | 1
+2026-04-29 22:25:17 | INFO | Epoch      | 190
+2026-04-29 22:25:17 | INFO | Train      | {'mse': 0.013} | loss: 0.013
+2026-04-29 22:25:17 | INFO | Test | {'mse': 0.204, 'rm2': 0.73, 'ci': 0.908} | loss: 0.204
+2026-04-29 22:29:58 | INFO | Fold       | 1
+2026-04-29 22:29:58 | INFO | Epoch      | 200
+2026-04-29 22:29:58 | INFO | Train      | {'mse': 0.009} | loss: 0.009
+2026-04-29 22:29:58 | INFO | Test | {'mse': 0.192, 'rm2': 0.751, 'ci': 0.911} | loss: 0.192
+2026-04-29 22:34:51 | INFO | Fold       | 1
+2026-04-29 22:34:51 | INFO | Epoch      | 210
+2026-04-29 22:34:51 | INFO | Train      | {'mse': 0.01} | loss: 0.01
+2026-04-29 22:34:51 | INFO | Test | {'mse': 0.194, 'rm2': 0.752, 'ci': 0.908} | loss: 0.194
+2026-04-29 22:39:30 | INFO | Fold       | 1
+2026-04-29 22:39:30 | INFO | Epoch      | 220
+2026-04-29 22:39:30 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 22:39:30 | INFO | Test | {'mse': 0.193, 'rm2': 0.738, 'ci': 0.914} | loss: 0.193
+2026-04-29 22:44:22 | INFO | Fold       | 1
+2026-04-29 22:44:22 | INFO | Epoch      | 230
+2026-04-29 22:44:22 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 22:44:22 | INFO | Test | {'mse': 0.2, 'rm2': 0.74, 'ci': 0.912} | loss: 0.2
+2026-04-29 22:49:13 | INFO | Fold       | 1
+2026-04-29 22:49:13 | INFO | Epoch      | 240
+2026-04-29 22:49:13 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 22:49:13 | INFO | Test | {'mse': 0.189, 'rm2': 0.751, 'ci': 0.915} | loss: 0.189
+2026-04-29 22:54:01 | INFO | Fold       | 1
+2026-04-29 22:54:01 | INFO | Epoch      | 250
+2026-04-29 22:54:01 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 22:54:01 | INFO | Test | {'mse': 0.193, 'rm2': 0.742, 'ci': 0.912} | loss: 0.193
+2026-04-29 22:58:33 | INFO | Fold       | 1
+2026-04-29 22:58:33 | INFO | Epoch      | 260
+2026-04-29 22:58:33 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 22:58:33 | INFO | Test | {'mse': 0.189, 'rm2': 0.748, 'ci': 0.912} | loss: 0.189
+2026-04-29 23:03:17 | INFO | Fold       | 1
+2026-04-29 23:03:17 | INFO | Epoch      | 270
+2026-04-29 23:03:17 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 23:03:17 | INFO | Test | {'mse': 0.194, 'rm2': 0.74, 'ci': 0.913} | loss: 0.194
+2026-04-29 23:07:58 | INFO | Fold       | 1
+2026-04-29 23:07:58 | INFO | Epoch      | 280
+2026-04-29 23:07:58 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 23:07:58 | INFO | Test | {'mse': 0.197, 'rm2': 0.735, 'ci': 0.911} | loss: 0.197
+2026-04-29 23:12:50 | INFO | Fold       | 1
+2026-04-29 23:12:50 | INFO | Epoch      | 290
+2026-04-29 23:12:50 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 23:12:50 | INFO | Test | {'mse': 0.191, 'rm2': 0.755, 'ci': 0.917} | loss: 0.191
+2026-04-29 23:17:40 | INFO | Fold       | 1
+2026-04-29 23:17:40 | INFO | Epoch      | 300
+2026-04-29 23:17:40 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+2026-04-29 23:17:40 | INFO | Test | {'mse': 0.195, 'rm2': 0.751, 'ci': 0.915} | loss: 0.195
+2026-04-29 23:22:32 | INFO | Fold       | 1
+2026-04-29 23:22:32 | INFO | Epoch      | 310
+2026-04-29 23:22:32 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 23:22:32 | INFO | Test | {'mse': 0.198, 'rm2': 0.749, 'ci': 0.913} | loss: 0.198
+2026-04-29 23:27:28 | INFO | Fold       | 1
+2026-04-29 23:27:28 | INFO | Epoch      | 320
+2026-04-29 23:27:28 | INFO | Train      | {'mse': 0.009} | loss: 0.009
+2026-04-29 23:27:28 | INFO | Test | {'mse': 0.195, 'rm2': 0.751, 'ci': 0.916} | loss: 0.195
+2026-04-29 23:32:29 | INFO | Fold       | 1
+2026-04-29 23:32:29 | INFO | Epoch      | 330
+2026-04-29 23:32:29 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 23:32:29 | INFO | Test | {'mse': 0.192, 'rm2': 0.747, 'ci': 0.913} | loss: 0.192
+2026-04-29 23:37:36 | INFO | Fold       | 1
+2026-04-29 23:37:36 | INFO | Epoch      | 340
+2026-04-29 23:37:36 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 23:37:36 | INFO | Test | {'mse': 0.19, 'rm2': 0.749, 'ci': 0.914} | loss: 0.19
+2026-04-29 23:42:22 | INFO | Fold       | 1
+2026-04-29 23:42:22 | INFO | Epoch      | 350
+2026-04-29 23:42:22 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 23:42:22 | INFO | Test | {'mse': 0.194, 'rm2': 0.751, 'ci': 0.915} | loss: 0.194
+2026-04-29 23:47:30 | INFO | Fold       | 1
+2026-04-29 23:47:30 | INFO | Epoch      | 360
+2026-04-29 23:47:30 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-29 23:47:30 | INFO | Test | {'mse': 0.211, 'rm2': 0.728, 'ci': 0.909} | loss: 0.211
+2026-04-29 23:52:18 | INFO | Fold       | 1
+2026-04-29 23:52:18 | INFO | Epoch      | 370
+2026-04-29 23:52:18 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+2026-04-29 23:52:18 | INFO | Test | {'mse': 0.2, 'rm2': 0.745, 'ci': 0.913} | loss: 0.2
+2026-04-29 23:57:13 | INFO | Fold       | 1
+2026-04-29 23:57:13 | INFO | Epoch      | 380
+2026-04-29 23:57:13 | INFO | Train      | {'mse': 0.004} | loss: 0.004
+2026-04-29 23:57:13 | INFO | Test | {'mse': 0.19, 'rm2': 0.753, 'ci': 0.915} | loss: 0.19
+2026-04-30 00:02:09 | INFO | Fold       | 1
+2026-04-30 00:02:09 | INFO | Epoch      | 390
+2026-04-30 00:02:09 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+2026-04-30 00:02:09 | INFO | Test | {'mse': 0.19, 'rm2': 0.746, 'ci': 0.914} | loss: 0.19
+2026-04-30 00:06:54 | INFO | Fold       | 1
+2026-04-30 00:06:54 | INFO | Epoch      | 400
+2026-04-30 00:06:54 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+2026-04-30 00:06:54 | INFO | Test | {'mse': 0.19, 'rm2': 0.759, 'ci': 0.916} | loss: 0.19

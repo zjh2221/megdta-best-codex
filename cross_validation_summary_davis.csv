@@ -1,0 +1,2 @@
+fold,best_val_mse,csv_file
+1,0.18882597982883453,fold_1_best_predictions_davis.csv

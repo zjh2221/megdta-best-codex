@@ -1,0 +1,7 @@
+{
+  "model_name": "esm2_t30_150M_UR50D",
+  "repr_layer": 30,
+  "dim": 640,
+  "max_len": 1000,
+  "num_proteins": 442
+}

@@ -1,0 +1,165 @@
+21:21:40 | INFO | GPU will be used for training (NVIDIA GeForce RTX 4090)
+21:22:27 | INFO | Testing fold 0 on davis dataset
+21:27:22 | INFO | Fold       | 0
+21:27:22 | INFO | Epoch      | 10
+21:27:22 | INFO | Train      | {'mse': 0.266} | loss: 0.266
+21:27:22 | INFO | Test | {'mse': 0.403, 'rm2': 0.425, 'ci': 0.875} | loss: 0.403
+21:32:24 | INFO | Fold       | 0
+21:32:24 | INFO | Epoch      | 20
+21:32:24 | INFO | Train      | {'mse': 0.153} | loss: 0.153
+21:32:24 | INFO | Test | {'mse': 0.31, 'rm2': 0.561, 'ci': 0.877} | loss: 0.31
+21:37:32 | INFO | Fold       | 0
+21:37:32 | INFO | Epoch      | 30
+21:37:32 | INFO | Train      | {'mse': 0.09} | loss: 0.09
+21:37:32 | INFO | Test | {'mse': 0.274, 'rm2': 0.634, 'ci': 0.883} | loss: 0.274
+21:42:39 | INFO | Fold       | 0
+21:42:39 | INFO | Epoch      | 40
+21:42:39 | INFO | Train      | {'mse': 0.064} | loss: 0.064
+21:42:39 | INFO | Test | {'mse': 0.24, 'rm2': 0.664, 'ci': 0.894} | loss: 0.24
+21:47:35 | INFO | Fold       | 0
+21:47:35 | INFO | Epoch      | 50
+21:47:35 | INFO | Train      | {'mse': 0.047} | loss: 0.047
+21:47:35 | INFO | Test | {'mse': 0.257, 'rm2': 0.674, 'ci': 0.889} | loss: 0.257
+21:52:55 | INFO | Fold       | 0
+21:52:55 | INFO | Epoch      | 60
+21:52:55 | INFO | Train      | {'mse': 0.036} | loss: 0.036
+21:52:55 | INFO | Test | {'mse': 0.231, 'rm2': 0.675, 'ci': 0.901} | loss: 0.231
+21:57:56 | INFO | Fold       | 0
+21:57:56 | INFO | Epoch      | 70
+21:57:56 | INFO | Train      | {'mse': 0.032} | loss: 0.032
+21:57:56 | INFO | Test | {'mse': 0.228, 'rm2': 0.707, 'ci': 0.901} | loss: 0.228
+22:02:52 | INFO | Fold       | 0
+22:02:52 | INFO | Epoch      | 80
+22:02:52 | INFO | Train      | {'mse': 0.026} | loss: 0.026
+22:02:52 | INFO | Test | {'mse': 0.215, 'rm2': 0.725, 'ci': 0.901} | loss: 0.215
+22:08:04 | INFO | Fold       | 0
+22:08:04 | INFO | Epoch      | 90
+22:08:04 | INFO | Train      | {'mse': 0.019} | loss: 0.019
+22:08:04 | INFO | Test | {'mse': 0.212, 'rm2': 0.727, 'ci': 0.905} | loss: 0.212
+22:13:29 | INFO | Fold       | 0
+22:13:29 | INFO | Epoch      | 100
+22:13:29 | INFO | Train      | {'mse': 0.023} | loss: 0.023
+22:13:29 | INFO | Test | {'mse': 0.23, 'rm2': 0.707, 'ci': 0.897} | loss: 0.23
+22:18:47 | INFO | Fold       | 0
+22:18:47 | INFO | Epoch      | 110
+22:18:47 | INFO | Train      | {'mse': 0.016} | loss: 0.016
+22:18:47 | INFO | Test | {'mse': 0.229, 'rm2': 0.7, 'ci': 0.9} | loss: 0.229
+22:23:53 | INFO | Fold       | 0
+22:23:53 | INFO | Epoch      | 120
+22:23:53 | INFO | Train      | {'mse': 0.013} | loss: 0.013
+22:23:53 | INFO | Test | {'mse': 0.205, 'rm2': 0.741, 'ci': 0.906} | loss: 0.205
+22:28:55 | INFO | Fold       | 0
+22:28:55 | INFO | Epoch      | 130
+22:28:55 | INFO | Train      | {'mse': 0.019} | loss: 0.019
+22:28:55 | INFO | Test | {'mse': 0.222, 'rm2': 0.719, 'ci': 0.906} | loss: 0.222
+22:34:02 | INFO | Fold       | 0
+22:34:02 | INFO | Epoch      | 140
+22:34:02 | INFO | Train      | {'mse': 0.011} | loss: 0.011
+22:34:02 | INFO | Test | {'mse': 0.204, 'rm2': 0.725, 'ci': 0.907} | loss: 0.204
+22:39:05 | INFO | Fold       | 0
+22:39:05 | INFO | Epoch      | 150
+22:39:05 | INFO | Train      | {'mse': 0.009} | loss: 0.009
+22:39:05 | INFO | Test | {'mse': 0.197, 'rm2': 0.733, 'ci': 0.912} | loss: 0.197
+22:44:07 | INFO | Fold       | 0
+22:44:07 | INFO | Epoch      | 160
+22:44:07 | INFO | Train      | {'mse': 0.008} | loss: 0.008
+22:44:07 | INFO | Test | {'mse': 0.194, 'rm2': 0.748, 'ci': 0.914} | loss: 0.194
+22:49:16 | INFO | Fold       | 0
+22:49:16 | INFO | Epoch      | 170
+22:49:16 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+22:49:16 | INFO | Test | {'mse': 0.196, 'rm2': 0.731, 'ci': 0.914} | loss: 0.196
+22:54:47 | INFO | Fold       | 0
+22:54:47 | INFO | Epoch      | 180
+22:54:47 | INFO | Train      | {'mse': 0.01} | loss: 0.01
+22:54:47 | INFO | Test | {'mse': 0.2, 'rm2': 0.728, 'ci': 0.912} | loss: 0.2
+23:00:12 | INFO | Fold       | 0
+23:00:12 | INFO | Epoch      | 190
+23:00:12 | INFO | Train      | {'mse': 0.013} | loss: 0.013
+23:00:12 | INFO | Test | {'mse': 0.204, 'rm2': 0.724, 'ci': 0.907} | loss: 0.204
+23:05:34 | INFO | Fold       | 0
+23:05:34 | INFO | Epoch      | 200
+23:05:34 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+23:05:34 | INFO | Test | {'mse': 0.194, 'rm2': 0.732, 'ci': 0.914} | loss: 0.194
+23:10:47 | INFO | Fold       | 0
+23:10:47 | INFO | Epoch      | 210
+23:10:47 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+23:10:47 | INFO | Test | {'mse': 0.194, 'rm2': 0.736, 'ci': 0.913} | loss: 0.194
+23:15:51 | INFO | Fold       | 0
+23:15:51 | INFO | Epoch      | 220
+23:15:51 | INFO | Train      | {'mse': 0.008} | loss: 0.008
+23:15:51 | INFO | Test | {'mse': 0.197, 'rm2': 0.736, 'ci': 0.913} | loss: 0.197
+23:20:52 | INFO | Fold       | 0
+23:20:52 | INFO | Epoch      | 230
+23:20:52 | INFO | Train      | {'mse': 0.007} | loss: 0.007
+23:20:52 | INFO | Test | {'mse': 0.201, 'rm2': 0.731, 'ci': 0.909} | loss: 0.201
+23:26:41 | INFO | Fold       | 0
+23:26:41 | INFO | Epoch      | 240
+23:26:41 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+23:26:41 | INFO | Test | {'mse': 0.195, 'rm2': 0.735, 'ci': 0.913} | loss: 0.195
+23:32:04 | INFO | Fold       | 0
+23:32:04 | INFO | Epoch      | 250
+23:32:04 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+23:32:04 | INFO | Test | {'mse': 0.195, 'rm2': 0.735, 'ci': 0.911} | loss: 0.195
+23:38:07 | INFO | Fold       | 0
+23:38:07 | INFO | Epoch      | 260
+23:38:07 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+23:38:07 | INFO | Test | {'mse': 0.194, 'rm2': 0.743, 'ci': 0.913} | loss: 0.194
+23:43:09 | INFO | Fold       | 0
+23:43:09 | INFO | Epoch      | 270
+23:43:09 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+23:43:09 | INFO | Test | {'mse': 0.195, 'rm2': 0.734, 'ci': 0.915} | loss: 0.195
+23:48:15 | INFO | Fold       | 0
+23:48:15 | INFO | Epoch      | 280
+23:48:15 | INFO | Train      | {'mse': 0.008} | loss: 0.008
+23:48:15 | INFO | Test | {'mse': 0.198, 'rm2': 0.73, 'ci': 0.911} | loss: 0.198
+23:53:19 | INFO | Fold       | 0
+23:53:19 | INFO | Epoch      | 290
+23:53:19 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+23:53:19 | INFO | Test | {'mse': 0.193, 'rm2': 0.75, 'ci': 0.914} | loss: 0.193
+23:58:49 | INFO | Fold       | 0
+23:58:49 | INFO | Epoch      | 300
+23:58:49 | INFO | Train      | {'mse': 0.006} | loss: 0.006
+23:58:49 | INFO | Test | {'mse': 0.195, 'rm2': 0.749, 'ci': 0.911} | loss: 0.195
+00:03:50 | INFO | Fold       | 0
+00:03:50 | INFO | Epoch      | 310
+00:03:50 | INFO | Train      | {'mse': 0.013} | loss: 0.013
+00:03:50 | INFO | Test | {'mse': 0.211, 'rm2': 0.736, 'ci': 0.902} | loss: 0.211
+00:08:43 | INFO | Fold       | 0
+00:08:43 | INFO | Epoch      | 320
+00:08:43 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:08:43 | INFO | Test | {'mse': 0.194, 'rm2': 0.745, 'ci': 0.914} | loss: 0.194
+00:13:48 | INFO | Fold       | 0
+00:13:48 | INFO | Epoch      | 330
+00:13:48 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:13:48 | INFO | Test | {'mse': 0.196, 'rm2': 0.737, 'ci': 0.916} | loss: 0.196
+00:18:45 | INFO | Fold       | 0
+00:18:45 | INFO | Epoch      | 340
+00:18:45 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:18:45 | INFO | Test | {'mse': 0.191, 'rm2': 0.747, 'ci': 0.917} | loss: 0.191
+00:23:33 | INFO | Fold       | 0
+00:23:33 | INFO | Epoch      | 350
+00:23:33 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:23:33 | INFO | Test | {'mse': 0.192, 'rm2': 0.745, 'ci': 0.915} | loss: 0.192
+00:29:04 | INFO | Fold       | 0
+00:29:04 | INFO | Epoch      | 360
+00:29:04 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:29:04 | INFO | Test | {'mse': 0.195, 'rm2': 0.741, 'ci': 0.916} | loss: 0.195
+00:34:25 | INFO | Fold       | 0
+00:34:25 | INFO | Epoch      | 370
+00:34:25 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:34:25 | INFO | Test | {'mse': 0.193, 'rm2': 0.751, 'ci': 0.916} | loss: 0.193
+00:39:35 | INFO | Fold       | 0
+00:39:35 | INFO | Epoch      | 380
+00:39:35 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:39:35 | INFO | Test | {'mse': 0.192, 'rm2': 0.743, 'ci': 0.918} | loss: 0.192
+00:44:56 | INFO | Fold       | 0
+00:44:56 | INFO | Epoch      | 390
+00:44:56 | INFO | Train      | {'mse': 0.005} | loss: 0.005
+00:44:56 | INFO | Test | {'mse': 0.194, 'rm2': 0.744, 'ci': 0.915} | loss: 0.194
+00:49:59 | INFO | Fold       | 0
+00:49:59 | INFO | Epoch      | 400
+00:49:59 | INFO | Train      | {'mse': 0.003} | loss: 0.003
+00:49:59 | INFO | Test | {'mse': 0.194, 'rm2': 0.745, 'ci': 0.917} | loss: 0.194
+[SGCF-AUG-V2] load_data wrapper installed
+[SGCF-AUG-V2] DRUG_SUBSTRUCT_MODE=fg, alpha=0.5, changed=68/68
+Saved fold 0 predictions to fold_0_best_predictions_davis.csv
